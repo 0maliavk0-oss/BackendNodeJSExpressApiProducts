@@ -43,7 +43,7 @@ Esta es una API simple para gestionar productos. Proporciona endpoints para obte
 
     En el Body (raw JSON) generar un usuario como por ejemplo:
     {
-    "email":"user3@example.com",
+    "email":"user1@example.com",
     "password":"contraseña1234"
     }
 
