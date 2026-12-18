@@ -33,13 +33,13 @@ Esta es una API simple para gestionar productos. Proporciona endpoints para obte
 
 ## Probar en Postman/Thunder Client o similar
 
-- GET => https://backendnodejsproyectofinal.vercel.app/api/products/
-- GET => https://backendnodejsproyectofinal.vercel.app/api/products/id => reemplazar el id por alguno del listado de productos, como por ejemplo => https://backendnodejsproyectofinal.vercel.app/api/products/6hUy9gIiyJEMYpwz61PC
+- GET => https://backendnodejsexpressapiproducts.vercel.app/api/products/
+- GET => https://backendnodejsexpressapiproducts.vercel.app/api/products/id => reemplazar el id por alguno del listado de productos, como por ejemplo => https://backendnodejsexpressapiproducts.vercel.app/api/products/6hUy9gIiyJEMYpwz61PC
 
 # Requiere de Autenticación
 
 - Solamente pueden agregar/eliminar productos los usuarios registrados y se registran en:
-  - POST - https://backendnodejsproyectofinal.vercel.app/api/auth/register
+  - POST - https://backendnodejsexpressapiproducts.vercel.app/api/auth/register
 
     En el Body (raw JSON) generar un usuario como por ejemplo:
     {
@@ -48,10 +48,10 @@ Esta es una API simple para gestionar productos. Proporciona endpoints para obte
     }
 
   - Con el mismo usuario generado hacer el login en el Body (raw JSON):
-    POST - https://backendnodejsproyectofinal.vercel.app/api/auth/login => Esto devuelve un Token
+    POST - https://backendnodejsexpressapiproducts.vercel.app/api/auth/login => Esto devuelve un Token
 
 * Para Agregar un producto:
-  - POST => https://backendnodejsproyectofinal.vercel.app/api/products
+  - POST => https://backendnodejsexpressapiproducts.vercel.app/api/products
 
   Es necesario agregar un Body como por ejemplo:
   {
@@ -64,5 +64,5 @@ Esta es una API simple para gestionar productos. Proporciona endpoints para obte
 * Para Eliminar el producto generado es necesario Autorization:
   Elegir "Bearer Token" y copiar y pegar el Token (generado previamente en el alta del producto).
 
-- DELETE => https://backendnodejsproyectofinal.vercel.app/api/products/id => Reemplazar el id por el del producto por ejemplo:  
-  https://backendnodejsproyectofinal.vercel.app/api/products/4458Av89PBRTP2JrSNJc
+- DELETE => https://backendnodejsexpressapiproducts.vercel.app/api/products/id => Reemplazar el id por el del producto por ejemplo:  
+  https://backendnodejsexpressapiproducts.vercel.app/api/products/4458Av89PBRTP2JrSNJc
